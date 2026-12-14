@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undertown · Informativa privacy</title>
+<style>
+  :root {
+    --fondo: #e9f4fb;
+    --carta: #fffaf2;
+    --inchiostro: #1d3a4d;
+    --tenue: #5b7a8c;
+    --bordo: #d8e3ea;
+    --acqua: #2f8be6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #0e2230;
+      --carta: #16303f;
+      --inchiostro: #e8f3fa;
+      --tenue: #9db9c8;
+      --bordo: #24485c;
+      --acqua: #6fc3ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: var(--fondo);
+    color: var(--inchiostro);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  .carta {
+    background: var(--carta);
+    border: 1px solid var(--bordo);
+    border-radius: 18px;
+    padding: 28px 24px;
+    margin-bottom: 22px;
+  }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 30px 0 8px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p, li { color: var(--inchiostro); }
+  .tenue { color: var(--tenue); font-size: 14px; }
+  a { color: var(--acqua); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .lingue { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+  .lingue a {
+    text-decoration: none;
+    border: 1px solid var(--bordo);
+    background: var(--carta);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--bordo); vertical-align: top; }
+  th { font-weight: 700; }
+  .scorri { overflow-x: auto; }
+  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 5px; font-size: 90%; }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="lingue">
+    <a href="#italiano">Italiano</a>
+    <a href="#english">English</a>
+  </div>
+
+  <!-- ============================= ITALIANO ============================= -->
+  <section id="italiano" class="carta">
+    <h1>Informativa privacy di Undertown</h1>
+    <p class="tenue">Ultimo aggiornamento: 12 dicembre 2026</p>
+
+    <p>Undertown è un gioco di tubi per iPhone. Questa pagina spiega, senza giri di
+    parole, quali dati riguardano il gioco e che cosa succede a ognuno.</p>
+
+    <p><strong>In breve:</strong> il gioco non ha account, non ha un suo server e non
+    manda i tuoi progressi da nessuna parte. Dal telefono escono solo poche
+    statistiche anonime di gioco (punto 7) e i dati legati alla pubblicità, questi
+    ultimi solo se la accetti.</p>
+
+    <h2>1. Chi è il titolare del trattamento</h2>
+    <p>
+      Andrea Beccegato<br>
+      Email: <a href="mailto:andrea@rbsrls.it">andrea@rbsrls.it</a>
+    </p>
+    <p>Per qualunque domanda su questa informativa, o per esercitare i tuoi diritti,
+    scrivi a quell'indirizzo.</p>
+
+    <h2>2. I tuoi progressi restano sul telefono</h2>
+    <p>Livelli finiti, stelle, gocce, bonus, oggetti del museo, vite, sfida del giorno,
+    suoni e vibrazione, e la tua scelta sulla pubblicità sono salvati nella memoria
+    dell'iPhone (<code>UserDefaults</code>), dentro l'app.</p>
+    <ul>
+      <li>Non c'è registrazione, non c'è login, non c'è nessun profilo.</li>
+      <li>Nessuno di questi dati viene inviato a noi: non abbiamo un server (le sole statistiche anonime sono descritte al punto 7).</li>
+      <li>Disinstallando il gioco si cancella tutto.</li>
+      <li>Si può azzerare anche senza disinstallare, da
+        <em>Impostazioni › Progressi › Ricomincia tutto da capo</em>.</li>
+    </ul>
+
+    <h2>3. La pubblicità</h2>
+    <p>Il gioco è gratuito e si mantiene con la pubblicità di
+    <strong>Google AdMob</strong>. Gli annunci compaiono fra un livello e l'altro —
+    mai durante una partita, mai nei primi dieci livelli, e non ci sono banner. I video
+    con premio si guardano solo se li scegli tu.</p>
+
+    <p>Per mostrare gli annunci, Google tratta alcuni dati come
+    <strong>titolare autonomo</strong>, cioè per proprie finalità e sotto la propria
+    responsabilità:</p>
+    <div class="scorri">
+      <table>
+        <tr><th>Dato</th><th>A che cosa serve</th></tr>
+        <tr>
+          <td>Identificativo pubblicitario del dispositivo (IDFA se dai il permesso di
+          tracciamento, altrimenti un identificativo legato alla sola app)</td>
+          <td>Scegliere gli annunci, limitare quante volte vedi lo stesso, misurare le
+          installazioni</td>
+        </tr>
+        <tr><td>Indirizzo IP</td><td>Capire in che paese sei e prevenire le frodi</td></tr>
+        <tr><td>Modello del dispositivo, versione di iOS, lingua, fuso orario</td>
+          <td>Mostrare l'annuncio nel formato e nella lingua giusti</td></tr>
+        <tr><td>Interazioni con l'annuncio (visto, toccato, video finito)</td>
+          <td>Pagare chi fa pubblicità e misurare i risultati</td></tr>
+        <tr><td>Dati tecnici e di diagnostica dell'SDK</td>
+          <td>Far funzionare la pubblicità e correggere gli errori</td></tr>
+      </table>
+    </div>
+
+    <h3>La tua scelta, e come cambiarla</h3>
+    <p>Quando apri il gioco per la prima volta ti viene chiesto se accetti gli annunci
+    scelti in base ai tuoi interessi. La richiesta usa il modulo di consenso di Google
+    (User Messaging Platform).</p>
+    <ul>
+      <li><strong>Se accetti</strong> (base giuridica: il tuo consenso, art. 6.1.a
+        GDPR) vedrai annunci personalizzati.</li>
+      <li><strong>Se non accetti</strong> vedrai comunque annunci, ma
+        <strong>non personalizzati</strong>: scelti solo in base al contesto, senza
+        profilazione (base giuridica: legittimo interesse a mantenere gratuito il
+        gioco, art. 6.1.f).</li>
+      <li>Il gioco funziona allo stesso modo in tutti e due i casi: non ci sono
+        vantaggi né penalità legati alla scelta.</li>
+    </ul>
+    <p>Puoi cambiare idea quando vuoi, da
+    <em>Impostazioni › Privacy › Cambia la scelta sulla pubblicità</em>.
+    Su iPhone puoi revocare anche il permesso di tracciamento da
+    <em>Impostazioni di iOS › Privacy e sicurezza › Tracciamento</em>.</p>
+    <p>Le informative di Google:
+      <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> e
+      <a href="https://policies.google.com/technologies/partner-sites">come Google usa
+      i dati dei siti e delle app dei suoi partner</a>.</p>
+
+    <h2>4. Game Center</h2>
+    <p>Se sei collegato a Game Center, il gioco manda ad <strong>Apple</strong> il
+    risultato della sfida del giorno, quanti livelli hai finito oggi, il livello più
+    alto raggiunto e gli obiettivi conquistati. Nelle classifiche compaiono il nickname
+    e il punteggio dei giocatori, Apple li mostra a tutti.</p>
+    <ul>
+      <li>Questi dati li tratta Apple, come titolare: noi non li riceviamo e non li
+        conserviamo.</li>
+      <li>Se non sei collegato a Game Center non esce niente: il gioco funziona
+        lo stesso, solo senza classifiche.</li>
+      <li>Game Center si disattiva dalle impostazioni dell'iPhone.</li>
+      <li>Informativa di Apple:
+        <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</li>
+    </ul>
+
+    <h2>5. Gli acquisti dentro l'app</h2>
+    <p>Gli acquisti (gocce, pacchetto iniziale, rimozione della pubblicità) li gestisce
+    interamente <strong>Apple</strong> con il suo sistema di pagamento. Non vediamo e
+    non conserviamo nessun dato di pagamento: né carta, né nome, né indirizzo. Al gioco
+    arriva soltanto la conferma che l'acquisto è andato a buon fine.</p>
+
+    <h2>6. Gli avvisi</h2>
+    <p>Se li attivi, il gioco può mandarti al massimo un avviso al giorno (quando la
+    sfida è pronta e quando la serie sta per scadere). Sono notifiche
+    <strong>locali</strong>: le programma l'iPhone, non passano da nessun server e non
+    esiste nessun identificativo di notifica. Si spengono dalle impostazioni del gioco
+    o da quelle di iOS.</p>
+
+    <h2>7. Statistiche anonime di gioco</h2>
+    <p>Per capire dove il gioco è troppo difficile, l'app manda a
+    <strong>TelemetryDeck</strong> (TelemetryDeck GmbH, Germania) pochi eventi anonimi:
+    livello cominciato, finito o lasciato a metà, stelle e mosse, che cosa scegli
+    quando finiscono mosse o vite, gli aiuti pagati e i pacchetti comprati.</p>
+    <ul>
+      <li>Non contengono nome, email, posizione né identificativo pubblicitario.</li>
+      <li>Al posto dell'iPhone arriva un'impronta cifrata (hash) che non permette di
+        risalire a te, più modello, versione di iOS e lingua.</li>
+      <li>Non servono per la pubblicità e non vengono incrociati con altri dati.</li>
+    </ul>
+
+    <h2>8. Trasferimenti fuori dall'Unione europea</h2>
+    <p>Google e Apple sono società statunitensi e possono trattare i dati anche fuori
+    dall'Unione europea. I trasferimenti avvengono sulla base delle clausole
+    contrattuali standard della Commissione europea e, dove applicabile, del
+    <em>EU–U.S. Data Privacy Framework</em>.</p>
+
+    <h2>9. Per quanto tempo</h2>
+    <ul>
+      <li>I dati del gioco restano sul telefono finché l'app è installata.</li>
+      <li>I dati pubblicitari li conserva Google secondo le proprie politiche.</li>
+      <li>I dati di Game Center e degli acquisti li conserva Apple secondo le proprie.</li>
+      <li>Le statistiche anonime le conserva TelemetryDeck secondo le proprie politiche.</li>
+    </ul>
+
+    <h2>10. I tuoi diritti</h2>
+    <p>Hai diritto di chiedere l'accesso ai tuoi dati, la rettifica, la cancellazione,
+    la limitazione del trattamento, la portabilità, e di opporti al trattamento. Puoi
+    revocare il consenso alla pubblicità personalizzata in qualunque momento, senza
+    che questo pregiudichi quanto fatto prima.</p>
+    <p>Dato che non abbiamo account né server, la cancellazione dei dati del gioco la
+    fai direttamente tu: disinstallando l'app, oppure con
+    <em>Impostazioni › Progressi › Ricomincia tutto da capo</em>. Per i dati trattati
+    da Google e da Apple vanno esercitati i diritti presso di loro, ai contatti indicati
+    nelle loro informative.</p>
+    <p>Se ritieni che il trattamento violi il GDPR puoi presentare reclamo al
+    <strong>Garante per la protezione dei dati personali</strong>
+    (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+    <h2>11. Bambini</h2>
+    <p>Undertown non è rivolto a bambini sotto i 13 anni e non raccoglie
+    consapevolmente i loro dati. Se sei un genitore e pensi che tuo figlio abbia dato
+    dati personali, scrivici: li cancelliamo.</p>
+
+    <h2>12. Modifiche a questa informativa</h2>
+    <p>Se cambia qualcosa, aggiorniamo questa pagina e la data in cima. Le modifiche
+    importanti vengono segnalate dentro il gioco.</p>
+  </section>
+
+  <!-- ============================== ENGLISH ============================= -->
+  <section id="english" class="carta" lang="en">
+    <h1>Undertown Privacy Policy</h1>
+    <p class="tenue">Last updated: 12 December 2026</p>
+
+    <p>Undertown is a pipe puzzle game for iPhone. This page explains, in plain words,
+    which data the game involves and what happens to each kind.</p>
+
+    <p><strong>In short:</strong> the game has no accounts, has no server of its own and
+    never sends your progress anywhere. All that leaves your phone is a few anonymous
+    gameplay statistics (section 7) and advertising-related data, the latter only if
+    you agree to it.</p>
+
+    <h2>1. Data controller</h2>
+    <p>
+      Andrea Beccegato<br>
+      Email: <a href="mailto:andrea@rbsrls.it">andrea@rbsrls.it</a>
+    </p>
+    <p>For any question about this policy, or to exercise your rights, write to that
+    address.</p>
+
+    <h2>2. Your progress stays on your phone</h2>
+    <p>Completed levels, stars, drops, boosts, museum objects, lives, the daily
+    challenge, sound and haptics settings and your advertising choice are stored in your
+    iPhone's own storage (<code>UserDefaults</code>), inside the app.</p>
+    <ul>
+      <li>No sign-up, no login, no profile.</li>
+      <li>None of this is sent to us: we have no server (the only anonymous statistics are described in section 7).</li>
+      <li>Deleting the game deletes all of it.</li>
+      <li>You can also reset it without deleting the app, from
+        <em>Settings › Progress › Start all over again</em>.</li>
+    </ul>
+
+    <h2>3. Advertising</h2>
+    <p>The game is free and is supported by <strong>Google AdMob</strong> advertising.
+    Ads appear between levels — never during a level, never in the first ten levels, and
+    there are no banners. Rewarded videos are always your choice.</p>
+
+    <p>To serve ads, Google processes some data as an
+    <strong>independent controller</strong>, for its own purposes and under its own
+    responsibility:</p>
+    <div class="scorri">
+      <table>
+        <tr><th>Data</th><th>What it is used for</th></tr>
+        <tr>
+          <td>Device advertising identifier (IDFA if you allow tracking, otherwise an
+          app-scoped identifier)</td>
+          <td>Selecting ads, limiting how often you see the same one, measuring
+          installs</td>
+        </tr>
+        <tr><td>IP address</td><td>Determining your country and preventing fraud</td></tr>
+        <tr><td>Device model, iOS version, language, time zone</td>
+          <td>Serving the ad in the right format and language</td></tr>
+        <tr><td>Ad interactions (shown, tapped, video completed)</td>
+          <td>Paying advertisers and measuring results</td></tr>
+        <tr><td>SDK technical and diagnostic data</td>
+          <td>Keeping advertising working and fixing errors</td></tr>
+      </table>
+    </div>
+
+    <h3>Your choice, and how to change it</h3>
+    <p>The first time you open the game you are asked whether you accept ads chosen
+    according to your interests. The request uses Google's consent module (User
+    Messaging Platform).</p>
+    <ul>
+      <li><strong>If you accept</strong> (legal basis: your consent, GDPR art. 6(1)(a))
+        you will see personalised ads.</li>
+      <li><strong>If you don't</strong> you will still see ads, but
+        <strong>non-personalised</strong> ones: chosen from context only, without
+        profiling (legal basis: legitimate interest in keeping the game free, art.
+        6(1)(f)).</li>
+      <li>The game works exactly the same either way: no advantages, no penalties.</li>
+    </ul>
+    <p>You can change your mind at any time, from
+    <em>Settings › Privacy › Change your advertising choice</em>.
+    On iPhone you can also withdraw the tracking permission from
+    <em>iOS Settings › Privacy &amp; Security › Tracking</em>.</p>
+    <p>Google's notices:
+      <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and
+      <a href="https://policies.google.com/technologies/partner-sites">how Google uses
+      data from sites and apps that use its services</a>.</p>
+
+    <h2>4. Game Center</h2>
+    <p>If you are signed in to Game Center, the game sends <strong>Apple</strong> your
+    daily challenge result, how many levels you finished today, the highest level you
+    reached and the achievements you earned. Leaderboards show players' nicknames and
+    scores, and Apple displays them to everyone.</p>
+    <ul>
+      <li>Apple processes this data as a controller: we neither receive nor store it.</li>
+      <li>If you are not signed in to Game Center nothing leaves your phone: the game
+        works the same, just without leaderboards.</li>
+      <li>Game Center can be turned off in your iPhone settings.</li>
+      <li>Apple's notice:
+        <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</li>
+    </ul>
+
+    <h2>5. In-app purchases</h2>
+    <p>Purchases (drops, starter pack, ad removal) are handled entirely by
+    <strong>Apple</strong> through its payment system. We never see or store any payment
+    data: no card, no name, no address. The game only receives confirmation that the
+    purchase succeeded.</p>
+
+    <h2>6. Notifications</h2>
+    <p>If you turn them on, the game may send you at most one notification a day (when
+    the daily challenge is ready and when your streak is about to end). They are
+    <strong>local</strong> notifications: your iPhone schedules them, they never pass
+    through any server and there is no push token. You can turn them off in the game's
+    settings or in iOS settings.</p>
+
+    <h2>7. Anonymous gameplay statistics</h2>
+    <p>To understand where the game is too hard, the app sends a few anonymous events to
+    <strong>TelemetryDeck</strong> (TelemetryDeck GmbH, Germany): level started,
+    finished or left unfinished, stars and moves, what you choose when moves or lives
+    run out, paid hints and purchased packs.</p>
+    <ul>
+      <li>They contain no name, email, location or advertising identifier.</li>
+      <li>Instead of your iPhone, a hashed fingerprint is sent that cannot be traced back
+        to you, plus device model, iOS version and language.</li>
+      <li>They are not used for advertising and are not combined with other data.</li>
+    </ul>
+
+    <h2>8. Transfers outside the European Union</h2>
+    <p>Google and Apple are US companies and may process data outside the European
+    Union. Transfers rely on the European Commission's standard contractual clauses and,
+    where applicable, on the <em>EU–U.S. Data Privacy Framework</em>.</p>
+
+    <h2>9. How long data is kept</h2>
+    <ul>
+      <li>Game data stays on your phone as long as the app is installed.</li>
+      <li>Advertising data is kept by Google according to its own policies.</li>
+      <li>Game Center and purchase data are kept by Apple according to its own.</li>
+      <li>Anonymous statistics are kept by TelemetryDeck according to its own policies.</li>
+    </ul>
+
+    <h2>10. Your rights</h2>
+    <p>You have the right to request access to your data, rectification, erasure,
+    restriction of processing, portability, and to object to processing. You can
+    withdraw your consent to personalised advertising at any time, without affecting
+    processing carried out before withdrawal.</p>
+    <p>Since we have no accounts and no server, you delete the game's data yourself: by
+    deleting the app, or with <em>Settings › Progress › Start all over again</em>. For
+    data processed by Google and Apple, exercise your rights with them, using the
+    contacts in their notices.</p>
+    <p>If you believe the processing infringes the GDPR you can lodge a complaint with
+    your national supervisory authority — in Italy, the
+    <strong>Garante per la protezione dei dati personali</strong>
+    (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+    <h2>11. Children</h2>
+    <p>Undertown is not directed at children under 13 and does not knowingly collect
+    their data. If you are a parent and believe your child provided personal data, write
+    to us and we will delete it.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>If anything changes we update this page and the date at the top. Important
+    changes are announced inside the game.</p>
+  </section>
+
+  <p class="tenue" style="text-align:center">Undertown · <a href="#italiano">Italiano</a> · <a href="#english">English</a></p>
+</main>
+</body>
+</html>
